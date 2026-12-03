@@ -33,8 +33,6 @@ public class MainActivity extends Activity {
             if (Build.VERSION.SDK_INT >= 26) startForegroundService(i); else startService(i);
             if (!Settings.canDrawOverlays(this)) toast("Izin overlay belum aktif, memakai notifikasi");
         });
-        add("Cara cadangan: panel lewat Aksesibilitas",
-                () -> open(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)));
         add("Boost sekarang", () -> { Stats.clean(this); info.setText(Stats.read(this)); });
         add("Berhenti", () -> stopService(new Intent(this, OverlayService.class)));
 
@@ -64,4 +62,4 @@ public class MainActivity extends Activity {
     }
 
     private void toast(String s) { Toast.makeText(this, s, Toast.LENGTH_LONG).show(); }
-  }
+    }
