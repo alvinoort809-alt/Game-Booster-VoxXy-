@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="access_desc">Hanya dipakai untuk menampilkan panel Game Booster di atas aplikasi lain. Tidak membaca isi layar atau ketikan.</string>
+</resources>
